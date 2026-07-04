@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run API",
+      "type": "shell",
+      "command": "npm run dev:api",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Flutter App",
+      "type": "shell",
+      "command": "npm run dev:app",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

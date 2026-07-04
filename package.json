@@ -1,0 +1,13 @@
+{
+  "name": "ai-life-receipt-monorepo",
+  "private": true,
+  "workspaces": ["app", "api", "shared"],
+  "packageManager": "npm@10.8.2",
+  "scripts": {
+    "setup": "npm install",
+    "dev": "npm run dev:api",
+    "dev:api": "npm --prefix api run start:dev",
+    "dev:app": "flutter run -d linux --project-directory app",
+    "build:shared": "npm --prefix shared run build"
+  }
+}
